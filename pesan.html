@@ -116,21 +116,59 @@
         </div>
 
         <div class="order-fields order-fields-extra">
-          <div class="order-field">
-            <label for="sauce-choice">Pilihan saus</label>
-            <select id="sauce-choice" name="sauce">
-              <option value="Tanpa saus">Tanpa saus</option>
-              <option>Hot Lava</option>
-              <option>BBQ</option>
-              <option>Blackpepper</option>
-              <option>Mentai</option>
-              <option>Keju</option>
-              <option>Mayonaise</option>
-              <option>Sambal Geprek</option>
-              <option>Sambal Matah</option>
-              <option>Sambal Ijo</option>
-            </select>
-          </div>
+         <div class="order-field">
+  <label for="sauce-1">Saus 1</label>
+  <select id="sauce-1">
+    <option value="">Tanpa saus</option>
+    <option>Hot Lava</option>
+    <option>BBQ</option>
+    <option>Blackpepper</option>
+    <option>Mentai</option>
+    <option>Keju</option>
+    <option>Mayonaise</option>
+    <option>Sambal Geprek</option>
+    <option>Sambal Matah</option>
+    <option>Sambal Ijo</option>
+  </select>
+</div>
+<div class="order-field">
+  <label for="sauce-2">Saus 2 <span>(opsional)</span></label>
+  <select id="sauce-2">
+    <option value="">Tidak ada</option>
+    <option>Hot Lava</option>
+    <option>BBQ</option>
+    <option>Blackpepper</option>
+    <option>Mentai</option>
+    <option>Keju</option>
+    <option>Mayonaise</option>
+    <option>Sambal Geprek</option>
+    <option>Sambal Matah</option>
+    <option>Sambal Ijo</option>
+  </select>
+</div>
+<input type="hidden" id="sauce-choice" name="sauce" value="Tanpa saus">
+<script>
+  (() => {
+    const saus1 = document.getElementById('sauce-1');
+    const saus2 = document.getElementById('sauce-2');
+    const gabungan = document.getElementById('sauce-choice');
+
+    function perbaruiSaus() {
+      // saus yang sama tidak bisa dipilih dua kali
+      for (const opsi of saus2.options) {
+        opsi.disabled = opsi.value !== '' && opsi.value === saus1.value;
+      }
+      if (saus2.selectedOptions[0].disabled) saus2.value = '';
+
+      const pilihan = [saus1.value, saus2.value].filter(Boolean);
+      gabungan.value = pilihan.join(' + ') || 'Tanpa saus';
+    }
+
+    saus1.addEventListener('change', perbaruiSaus);
+    saus2.addEventListener('change', perbaruiSaus);
+    perbaruiSaus();
+  })();
+</script>
           <div class="order-field">
             <label for="order-notes">Catatan <span>(opsional)</span></label>
             <input id="order-notes" name="notes" type="text" placeholder="Contoh: sambal dipisah">
