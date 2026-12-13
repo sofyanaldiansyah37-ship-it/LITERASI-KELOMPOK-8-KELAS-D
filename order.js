@@ -33,6 +33,7 @@ if (orderForm) {
   orderForm.querySelectorAll(".order-item").forEach((item) => {
     const checkbox = item.querySelector('input[name="items"]');
     const quantityInput = item.querySelector("[data-quantity]");
+    quantityInput.required = true;
 
     checkbox.addEventListener("change", () => {
       quantityInput.disabled = !checkbox.checked;
