@@ -141,7 +141,7 @@ h2 { margin-bottom: 0; font-size: clamp(31px, 3.2vw, 41px); line-height: 1.2; fo
 .menu-price { display: flex; gap: 7px; align-items: center; color: var(--red); font-size: 11px; }
 .menu-price span { color: #b6b0a5; font-weight: 400; }
 .dressing-card { padding: 19px 18px 17px; border-radius: 12px; background: #fff6db; }
-.ambam-menu-preview { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 14px; border: 1px solid #eadfbd; border-radius: 9px; background: #fff; }
+.ambam-menu-preview { display: block; width: 100%; height: auto; margin-bottom: 14px; border: 1px solid #eadfbd; border-radius: 9px; background: #fff; }
 .dressing-heading { display: flex; align-items: center; gap: 10px; }
 .dressing-icon { display: grid; width: 41px; height: 41px; place-items: center; border-radius: 12px; background: #fff; font-size: 21px; }
 .dressing-heading .eyebrow { margin-bottom: 4px; font-size: 8px; letter-spacing: 1px; }
