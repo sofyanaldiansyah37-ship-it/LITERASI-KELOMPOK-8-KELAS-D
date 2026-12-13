@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff9df">
+  <meta name="description" content="Isi formulir pemesanan menu Kantin Ambam bersama TitipDonk.">
+  <title>Pemesanan — TitipDonk</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="order.js" defer></script>
+</head>
+<body class="order-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="TitipDonk, beranda">
+      <img src="assets/titipdonk-logo.png" alt="Logo TitipDonk">
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html#menu">Menu</a>
+      <a href="index.html#cara-pesan">Cara pesan</a>
+      <a href="index.html#lokasi">Lokasi</a>
+    </nav>
+    <a class="header-cta" href="index.html">Kembali ke beranda <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="order-main section-wrap">
+    <div class="order-heading">
+      <p class="eyebrow">FORMULIR PEMESANAN</p>
+      <h1 id="order-title">Jajan enak,<br><span>tinggal titip.</span></h1>
+      <p>Pilih menu dan isi titik antar di UINSA Kampus 2 Gunung Anyar.</p>
+    </div>
+
+    <div class="order-notice">
+      <span aria-hidden="true">ℹ</span>
+      <p>Formulir ini masih berupa demo: ringkasan pesanan hanya tampil di halaman ini dan belum dikirim ke kantin.</p>
+    </div>
+
+    <form class="order-form" id="order-form">
+      <section class="order-panel" aria-labelledby="customer-title">
+        <div class="order-panel-heading">
+          <span class="step-number">01</span>
+          <div><p class="eyebrow">DETAIL PESANAN</p><h2 id="customer-title">Data pemesan</h2></div>
+        </div>
+        <div class="order-fields">
+          <div class="order-field">
+            <label for="customer-name">Nama kamu</label>
+            <input id="customer-name" name="customerName" type="text" autocomplete="name" placeholder="Contoh: Nisa" required>
+          </div>
+          <div class="order-field">
+            <label for="delivery-point">Titik antar</label>
+            <input id="delivery-point" name="deliveryPoint" type="text" placeholder="Contoh: Gedung F, lantai 2" required>
+          </div>
+        </div>
+      </section>
+
+      <section class="order-panel" aria-labelledby="menu-choice-title">
+        <div class="order-panel-heading">
+          <span class="step-number">02</span>
+          <div><p class="eyebrow">PILIH FAVORITMU</p><h2 id="menu-choice-title">Mau pesan apa?</h2></div>
+        </div>
+        <div class="order-items">
+          <article class="order-item">
+            <label class="order-item-choice">
+              <input type="checkbox" name="items" value="Nasi Chicken Celup (paha/dada)" data-price="13000">
+              <span><strong>Nasi Chicken Celup</strong><small>Paha bawah/atas atau dada</small></span>
+              <b>Rp13.000</b>
+            </label>
+            <div class="order-quantity">
+              <label for="qty-chicken">Jumlah</label>
+              <input id="qty-chicken" type="number" min="1" value="1" inputmode="numeric" data-quantity disabled>
+            </div>
+          </article>
+          <article class="order-item">
+            <label class="order-item-choice">
+              <input type="checkbox" name="items" value="Nasi Chicken Celup (sayap)" data-price="12000">
+              <span><strong>Nasi Chicken Celup</strong><small>Sayap</small></span>
+              <b>Rp12.000</b>
+            </label>
+            <div class="order-quantity">
+              <label for="qty-wing">Jumlah</label>
+              <input id="qty-wing" type="number" min="1" value="1" inputmode="numeric" data-quantity disabled>
+            </div>
+          </article>
+          <article class="order-item">
+            <label class="order-item-choice">
+              <input type="checkbox" name="items" value="Nasi Chicken Pok-Pok" data-price="12000">
+              <span><strong>Nasi Chicken Pok-Pok</strong><small>Ayam pok-pok dengan nasi</small></span>
+              <b>Rp12.000</b>
+            </label>
+            <div class="order-quantity">
+              <label for="qty-pokpok">Jumlah</label>
+              <input id="qty-pokpok" type="number" min="1" value="1" inputmode="numeric" data-quantity disabled>
+            </div>
+          </article>
+          <article class="order-item">
+            <label class="order-item-choice">
+              <input type="checkbox" name="items" value="Nasi Nugget" data-price="12000">
+              <span><strong>Nasi Nugget</strong><small>Nugget dan nasi hangat</small></span>
+              <b>Rp12.000</b>
+            </label>
+            <div class="order-quantity">
+              <label for="qty-nugget">Jumlah</label>
+              <input id="qty-nugget" type="number" min="1" value="1" inputmode="numeric" data-quantity disabled>
+            </div>
+          </article>
+          <article class="order-item">
+            <label class="order-item-choice">
+              <input type="checkbox" name="items" value="Nasi Gila" data-price="12000">
+              <span><strong>Nasi Gila</strong><small>Nasi dengan lauk pilihan</small></span>
+              <b>Rp12.000</b>
+            </label>
+            <div class="order-quantity">
+              <label for="qty-gila">Jumlah</label>
+              <input id="qty-gila" type="number" min="1" value="1" inputmode="numeric" data-quantity disabled>
+            </div>
+          </article>
+        </div>
+
+        <div class="order-fields order-fields-extra">
+          <div class="order-field">
+            <label for="sauce-choice">Pilihan saus</label>
+            <select id="sauce-choice" name="sauce">
+              <option value="Tanpa saus">Tanpa saus</option>
+              <option>Hot Lava</option>
+              <option>BBQ</option>
+              <option>Blackpepper</option>
+              <option>Mentai</option>
+              <option>Keju</option>
+              <option>Mayonaise</option>
+              <option>Sambal Geprek</option>
+              <option>Sambal Matah</option>
+              <option>Sambal Ijo</option>
+            </select>
+          </div>
+          <div class="order-field">
+            <label for="order-notes">Catatan <span>(opsional)</span></label>
+            <input id="order-notes" name="notes" type="text" placeholder="Contoh: sambal dipisah">
+          </div>
+        </div>
+      </section>
+
+      <div class="order-submit-area">
+        <p class="order-total">Estimasi total <strong id="order-total">Rp0</strong></p>
+        <p class="order-error" id="order-error" role="alert" hidden>Pilih minimal satu menu untuk melanjutkan.</p>
+        <button class="button button-primary order-submit" type="submit">Siapkan ringkasan <span aria-hidden="true">→</span></button>
+      </div>
+    </form>
+
+    <section class="order-result" id="order-result" aria-live="polite" hidden>
+      <p class="eyebrow">RINGKASAN PESANAN</p>
+      <h2>Pesananmu sudah dirangkum.</h2>
+      <div id="order-summary"></div>
+      <p class="order-result-note">Ini hanya ringkasan demo; pesanan belum terkirim ke Kantin Ambam.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html" aria-label="TitipDonk, kembali ke beranda">
+      <img src="assets/titipdonk-logo.png" alt="">
+      <span>TitipDonk.</span>
+    </a>
+    <p>Teman jajanmu di UINSA Kampus 2.</p>
+    <span class="footer-credit">Dibuat dengan <span aria-label="cinta">♥</span> untuk anak kampus</span>
+  </footer>
+</body>
+</html>
