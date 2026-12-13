@@ -273,3 +273,8 @@ h2 { margin-bottom: 0; font-size: clamp(31px, 3.2vw, 41px); line-height: 1.2; fo
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+/* Logo TitipDonk menggantikan teks */
+.art-logo { position: absolute; left: 24px; bottom: 40px; width: 96px; height: 96px; object-fit: contain; mix-blend-mode: multiply; transform: rotate(-8deg); }
+.map-logo { position: absolute; z-index: 1; right: 18px; bottom: 18px; width: 56px; height: 56px; object-fit: contain; mix-blend-mode: multiply; }
+.footer-brand img { width: 64px; height: 64px; }
+@media (max-width: 760px) { .art-logo { left: 10px; bottom: 20px; width: 72px; height: 72px; } }
