@@ -1,186 +1,260 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#fff9df">
-  <meta name="description" content="TitipDonk, layanan titip makanan untuk mahasiswa UINSA Kampus 2 Gunung Anyar.">
-  <title>TitipDonk — Jajan kampus, tinggal titip</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TitipDonk — Titip Pesan Menu Kantin Ambam</title>
+  <meta
+    name="description"
+    content="TitipDonk mengantarkan menu Kantin Ambam langsung ke Gedung Fakultas Sains dan Teknologi (Lantai 1–8). Tersedia Nasi Chicken Celup dengan 9 pilihan dressing (1 atau 2 macam), Pok-Pok, Nugget, dan Nasi Gila."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="TitipDonk, beranda">
-      <img src="assets/titipdonk-logo.png" alt="Logo TitipDonk">
-    </a>
-    <nav class="main-nav" aria-label="Navigasi utama">
-      <a href="#menu">Menu</a>
-      <a href="#cara-pesan">Cara pesan</a>
-      <a href="#lokasi">Lokasi</a>
-    </nav>
-    <a class="header-cta" href="pesan.html">Pesan sekarang <span aria-hidden="true">↗</span></a>
+<body data-page="intro">
+  <!-- Header / Navigation -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand" aria-label="Beranda TitipDonk">
+        <img
+          src="assets/logo-titipdonk.png"
+          alt="Logo TitipDonk"
+          class="brand-logo"
+        />
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">Kantin Ambam • FST</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="#tentang">Tentang Warung</a>
+        <a href="#saos">Dressing Celup</a>
+        <a href="#menu">Daftar Menu</a>
+        <a href="#info-warung">Info Antar FST</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="pesan.html" class="btn btn-primary btn-sm">
+          Pesan Sekarang →
+        </a>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Teman jajan anak UINSA</p>
-        <h1 id="hero-title">Lapar di kampus?<br><span>TitipDonk.</span></h1>
-        <p class="hero-description">Makanan kantin favoritmu, diantar sampai dekat kelas. Praktis buat kamu yang lagi sibuk kuliah di UINSA Kampus 2 Gunung Anyar.</p>
-       <div class="hero-actions">
-  <a class="button button-primary" href="pesan.html">Pesan sekarang <span aria-hidden="true">→</span></a>
-  <a class="text-link" href="#menu">Lihat menu hari ini</a>
-</div>
-        <div class="hero-note">
-          <span class="note-icon" aria-hidden="true">📍</span>
-          <span><strong>Area antar</strong><br>UINSA Kampus 2, Gunung Anyar</span>
-        </div>
-      </div>
-
-      <div class="hero-art" aria-label="Ilustrasi semangkuk nasi ayam">
-        <div class="art-sun"></div>
-        <span class="art-sparkle sparkle-one" aria-hidden="true">✳</span>
-        <span class="art-sparkle sparkle-two" aria-hidden="true">✦</span>
-        <div class="food-card">
-          <span class="food-label">MENU PILIHAN</span>
-          <div class="food-bowl" aria-hidden="true">
-            <span class="food-emoji">🍗</span>
-            <span class="food-rice">🍚</span>
+    <!-- Hero / Introduction Section (No Prices) -->
+    <section class="hero" id="tentang">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="dot-live" aria-hidden="true"></span>
+            <span>TitipDonk × Kantin Ambam • Khusus Antar Gedung FST (Lantai 1–8)</span>
           </div>
-          <div class="food-card-caption">
-            <span>Nasi Chicken Pok-Pok</span>
-            <strong>Rp12K</strong>
+          <h1>
+            Mager Turun ke Kantin?
+            <span class="highlight">TitipDonk</span> Aja Menu Kantin Ambam!
+          </h1>
+          <p class="hero-desc">
+            Lewat <strong>TitipDonk</strong>, mahasiswa di Gedung Fakultas Sains
+            dan Teknologi bisa pesan menu favorit dari <strong>Kantin Ambam</strong>
+            tanpa perlu antre atau turun dari lantai atas. Pilih
+            <strong>Nasi Chicken Celup</strong> (Dada, Paha Atas, Paha Bawah, atau Sayap)
+            dengan <strong>1 atau 2 macam dressing</strong>, atau pesan
+            <em>Nasi Chicken Pok-Pok</em>, <em>Nasi Nugget</em>, dan <em>Nasi Gila</em>!
+          </p>
+
+          <div class="hero-cta">
+            <a href="pesan.html" class="btn btn-primary btn-lg">
+              Mulai Pesan Makanan →
+            </a>
+            <a href="#saos" class="btn btn-outline btn-lg">
+              Lihat 9 Pilihan Dressing
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Ringkasan TitipDonk">
+            <div class="metric-item">
+              <strong>5 Menu Utama</strong>
+              <span>Celup, Pok-Pok, Nugget, Gila</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>9 Dressing</strong>
+              <span>Khusus Nasi Chicken Celup</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>Antar FST</strong>
+              <span>Langsung ke Lantai 1–8</span>
+            </div>
           </div>
         </div>
-        <div class="floating-tag"><span aria-hidden="true">⚡</span> Gampang &amp; praktis</div>
-<img class="art-logo" src="assets/titipdonk-logo.png" alt="Logo TitipDonk">      </div>
-    </section>
 
-    <section class="quick-facts" aria-label="Informasi layanan">
-      <div class="fact">
-        <span class="fact-icon fact-red" aria-hidden="true">♡</span>
-        <div><strong>Favorit mahasiswa</strong><span>Menu pilihan TitipDonk</span></div>
-      </div>
-      <div class="fact">
-        <span class="fact-icon fact-yellow" aria-hidden="true">⌖</span>
-        <div><strong>Fokus area kampus</strong><span>UINSA Kampus 2</span></div>
-      </div>
-      <div class="fact">
-        <span class="fact-icon fact-green" aria-hidden="true">↗</span>
-        <div><strong>Tinggal titip</strong><span>Nggak perlu antre sendiri</span></div>
-      </div>
-    </section>
-
-    <section class="menu-section section-wrap" id="menu" aria-labelledby="menu-title">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">MENU VERSI TITIPDONK</p>
-          <h2 id="menu-title">Menu yang bikin <span>semangat.</span></h2>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-badge-top">🍗 Menu Andalan Kantin Ambam</div>
+            <img
+              src="assets/celup/dada/hot-lava.jpg"
+              alt="Nasi Chicken Celup Dada dengan dressing di TitipDonk"
+              class="hero-image"
+            />
+            <div class="hero-floating-card">
+              <div>
+                <span class="mini-tag">Khusus Nasi Chicken Celup</span>
+                <strong>Pilih Bagian Ayam &amp; 1/2 Dressing — Foto Berubah!</strong>
+              </div>
+              <a href="pesan.html" class="btn btn-primary btn-sm">
+                Pesan Sekarang
+              </a>
+            </div>
+          </div>
         </div>
-        <p class="section-intro">Menu andalan buat nemenin jeda kuliahmu. Pilih favoritmu!</p>
       </div>
+    </section>
 
-      <div class="menu-layout">
-        <div class="menu-grid">
-          <article class="menu-card">
-            <div class="menu-card-top">
-              <span class="menu-emoji" aria-hidden="true">🍗</span>
-              <span class="menu-tag">Best seller</span>
+    <!-- Dressing Explanation & Showcase (No Prices, Only for Nasi Chicken Celup) -->
+    <section class="section section-sauces" id="saos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">KHUSUS MENU NASI CHICKEN CELUP</span>
+            <h2>9 Pilihan Dressing — Bisa 1 Macam atau Mix 2 Macam</h2>
+          </div>
+          <p class="section-subtitle">
+            Topping dressing hanya tersedia untuk menu <strong>Nasi Chicken Celup</strong>
+            (Dada, Paha Atas, Paha Bawah, atau Sayap). Menu lainnya disajikan sesuai
+            resep khas warung tanpa dressing tambahan.
+          </p>
+        </div>
+
+        <div class="mode-cards">
+          <article class="mode-card">
+            <div class="mode-icon">1️⃣</div>
+            <div class="mode-body">
+              <div class="mode-title-row">
+                <h3>1 Macam Dressing</h3>
+                <span class="price-tag tag-free">Rasa Tunggal</span>
+              </div>
+              <p>
+                Nasi Chicken Celup dicelup/disiram penuh dengan satu pilihan
+                dressing favoritmu dari 9 varian yang tersedia.
+              </p>
             </div>
-<h3>Nasi Chicken Celup</h3>
-<p>Pilih sayap, paha bawah, paha atas, atau dada dengan nasi hangat.</p>
-<div class="menu-options"><span>Sayap</span><span>Paha</span><span>Dada</span></div>
-<div class="menu-price"><strong>Mulai Rp12.000</strong> <a class="text-link" href="pesan.html">Pesan →</a></div>          </article>
-          <article class="menu-card">
-            <div class="menu-card-top">
-              <span class="menu-emoji menu-emoji-yellow" aria-hidden="true">🍱</span>
-              <span class="menu-tag menu-tag-yellow">Favorit</span>
-            </div>
-            <h3>Nasi Chicken Pok-Pok</h3>
-            <p>Ayam pok-pok renyah disajikan bersama nasi hangat.</p>
-            <div class="menu-options"><span>Crispy</span><span>Gurih</span></div>
-            <div class="menu-price"><strong>Rp12.000</strong> <a class="text-link" href="pesan.html">Pesan →</a></div>
           </article>
-          <article class="menu-card">
-            <div class="menu-card-top">
-              <span class="menu-emoji menu-emoji-green" aria-hidden="true">🍜</span>
-              <span class="menu-tag menu-tag-green">Porsi puas</span>
+
+          <article class="mode-card mode-card-featured">
+            <div class="mode-icon">2️⃣</div>
+            <div class="mode-body">
+              <div class="mode-title-row">
+                <h3>2 Macam Dressing (Mix)</h3>
+                <span class="price-tag tag-accent">Kombinasi Dual Rasa</span>
+              </div>
+              <p>
+                Padukan 2 varian dressing sekaligus pada Nasi Chicken Celup—bisa
+                disiram <strong>Half-Half</strong> di atas ayam atau
+                <strong>Pisah di Cup</strong>!
+              </p>
             </div>
-            <h3>Nasi Nugget</h3>
-            <p>Nasi hangat dengan nugget renyah untuk teman belajar.</p>
-            <div class="menu-options"><span>Praktis</span><span>Lengkap</span></div>
-           <div class="menu-price"><strong>Rp12.000</strong> <a class="text-link" href="pesan.html">Pesan →</a></div>
           </article>
-          <article class="menu-card">
-            <div class="menu-card-top">
-              <span class="menu-emoji menu-emoji-pink" aria-hidden="true">🍳</span>
-              <span class="menu-tag menu-tag-pink">Hemat</span>
+        </div>
+
+        <!-- 9 Dressing Variants Showcase (Info Only, No Prices) -->
+        <div class="sauce-showcase-grid" id="intro-sauce-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Showcase Section (Info Only, No Prices) -->
+    <section class="section section-menu" id="menu">
+      <div class="container">
+        <div class="section-header menu-header">
+          <div>
+            <span class="eyebrow">DAFTAR MENU KANTIN AMBAM</span>
+            <h2>Ada Menu Apa Saja di TitipDonk?</h2>
+          </div>
+          <p class="section-subtitle">
+            Semua menu disajikan hangat dengan nasi putih pulen—pas untuk
+            makan siang di sela jadwal kuliah.
+          </p>
+        </div>
+
+        <div class="category-tabs" role="tablist" aria-label="Kategori Menu">
+          <button type="button" class="tab-btn active" data-category="all" role="tab" aria-selected="true">
+            Semua Menu
+          </button>
+          <button type="button" class="tab-btn" data-category="celup" role="tab" aria-selected="false">
+            🍗 Nasi Chicken Celup (Pakai Dressing)
+          </button>
+          <button type="button" class="tab-btn" data-category="lainnya" role="tab" aria-selected="false">
+            🍛 Menu Tanpa Dressing
+          </button>
+        </div>
+
+        <div class="menu-grid" id="intro-menu-grid">
+          <!-- Populated by app.js without prices -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Delivery & CTA Info Section -->
+    <section class="section section-info" id="info-warung">
+      <div class="container">
+        <div class="info-banner">
+          <div class="info-grid">
+            <div class="info-block">
+              <span class="eyebrow">KHUSUS PENGANTARAN GEDUNG FST</span>
+              <h2>Mager Turun dari Gedung? TitipDonk Siap Antar ke Lantaimu!</h2>
+              <p>
+                Layanan pemesanan online <strong>TitipDonk</strong> khusus
+                mengantarkan makanan dari <strong>Kantin Ambam</strong> ke
+                mahasiswa di <strong>Gedung Fakultas Sains dan Teknologi</strong>
+                (Lantai 1 hingga Lantai 8). Pilih menumu di halaman pemesanan,
+                pilih lantai tujuan, lalu bayar langsung lewat QRIS di web!
+              </p>
+              <div class="mt-md">
+                <a href="pesan.html" class="btn btn-primary btn-lg">
+                  Lanjut ke Halaman Pemesanan →
+                </a>
+              </div>
             </div>
-            <h3>Nasi Gila</h3>
-            <p>Menu nasi penuh rasa dengan lauk pilihan Kantin Ambam.</p>
-            <div class="menu-options"><span>Pedas</span><span>Favorit</span></div>
-            <div class="menu-price"><strong>Rp12.000</strong> <a class="text-link" href="pesan.html">Pesan →</a></div>          </article>
+            <div class="info-cards">
+              <div class="info-mini-card">
+                <strong>🏛️ Khusus Gedung Sains &amp; Teknologi</strong>
+                <span>Pengantaran langsung ke ruangan atau selasar dari Lantai 1 sampai Lantai 8</span>
+              </div>
+              <div class="info-mini-card">
+                <strong>📸 Foto Sesuai Potongan &amp; Dressing</strong>
+                <span>Pilih Dada, Paha Atas, Paha Bawah, atau Sayap—fotonya berubah langsung tiap pilih dressing</span>
+              </div>
+              <div class="info-mini-card">
+                <strong>📱 Pembayaran QRIS Langsung di Web</strong>
+                <span>Scan QRIS langsung dari layar web, atau pilih Tunai (COD) &amp; Transfer</span>
+              </div>
+            </div>
+          </div>
         </div>
-
-        <aside class="dressing-card">
-<img class="ambam-menu-preview" src="assets/menu.png" alt="Menu Kantin Ambam">
-<div class="dressing-heading">
-  <span class="dressing-icon" aria-hidden="true">🧂</span>
-  <div><p class="eyebrow">BIAR MAKIN MANTAP</p><h3>Pilih saus</h3></div>
-</div>
-          <p class="dressing-copy">Tambahkan sentuhan rasa sesuai selera.</p>
-          <ul class="dressing-list">
-            <li>Hot lava</li>
-            <li>BBQ</li>
-            <li>Blackpepper</li>
-            <li>Mentai</li>
-            <li>Keju</li>
-            <li>Mayonaise</li>
-            <li>Sambal Geprek</li>
-            <li>Sambal Matah</li>
-            <li>Sambal Ijo</li>
-          </ul>
-          <div class="dressing-footnote">*Menu dan harga disesuaikan dari Kantin Ambam.</div>
-        </aside>
       </div>
-    </section>
-
-    <section class="how-section" id="cara-pesan" aria-labelledby="how-title">
-      <div class="section-wrap how-inner">
-        <div class="how-heading">
-          <p class="eyebrow">NGGAK PAKE RIBET</p>
-          <h2 id="how-title">Jajan jadi<br><span>lebih santai.</span></h2>
-          <p>Pilih makanan, titip ke kami, dan lanjut fokus sama kegiatanmu.</p>
-        </div>
-        <ol class="steps">
-          <li><span class="step-number">01</span><div><h3>Pilih menu</h3><p>Tentukan makanan dan saus favorit dari menu TitipDonk.</p></div></li>
-          <li><span class="step-number">02</span><div><h3>Tentukan titik antar</h3><p>Pesanan ditujukan untuk area UINSA Kampus 2 Gunung Anyar.</p></div></li>
-          <li><span class="step-number">03</span><div><h3>Makan, deh!</h3><p>Nikmati jajanmu dan kembali beraktivitas tanpa antre.</p></div></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="location-section section-wrap" id="lokasi" aria-labelledby="location-title">
-      <div class="location-copy">
-        <p class="eyebrow">DEKAT DARI KAMPUS</p>
-        <h2 id="location-title">Jajan sekitar<br><span>Gunung Anyar.</span></h2>
-        <p>TitipDonk hadir buat bantu urusan makan di sekitar UINSA Kampus 2. Menu rekomendasi kami dirancang buat selera anak kampus.</p>
-        <span class="location-pill"><span class="status-dot"></span> UINSA Kampus 2 · Gunung Anyar</span>
-      </div>
-      <div class="location-visual" aria-hidden="true">
-        <span class="map-label map-label-top">KAMPUS 2</span>
-        <span class="map-label map-label-bottom">TITIPDONK</span>
-        <span class="map-pin pin-campus">⌂</span>
-<img class="map-logo" src="assets/titipdonk-logo.png" alt="">      </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <a class="footer-brand" href="#" aria-label="TitipDonk, kembali ke atas">
-      <img src="assets/titipdonk-logo.png" alt="">
-      <span>TitipDonk.</span>
-    </a>
-  <img src="assets/titipdonk-logo.png" alt="TitipDonk">
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>TitipDonk — Titip Pesan Menu Kantin Ambam</strong>
+        <p>Nasi Chicken Celup (9 pilihan dressing), Pok-Pok, Nugget, dan Nasi Gila.</p>
+      </div>
+      <div class="footer-meta">
+        <span>Jam Buka: Senin – Sabtu, 08.00 – 20.00 WIB</span>
+        <span>WhatsApp TitipDonk: 0812-3456-7890</span>
+      </div>
+    </div>
   </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>
