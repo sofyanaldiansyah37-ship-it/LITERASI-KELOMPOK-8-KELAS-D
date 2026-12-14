@@ -1,9 +1,4 @@
-/* ==========================================================================
-   SaosKu — Warung Ayam Bersaos Kampus
-   Warm, appetizing street-food-meets-modern-campus aesthetic
-   ========================================================================== */
-
-:root {
+root {
   --bg: #fffbf5;
   --surface: #ffffff;
   --surface-alt: #fff4e8;
